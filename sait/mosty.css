@@ -1,0 +1,47 @@
+/* Сторінка «Мости» (mosty.html). Доповнює base, poslugy_d, viniry, total, na_impl */
+.mo1,.mo2,.mo4{position:sticky;top:var(--top);height:var(--fh);overflow:hidden}
+.mo1 h1,.mo1 h2,.mo2 h2,.mo3 h2,.mo5 h2{font-size:clamp(36px,min(4.1vw,9vh),80px);line-height:1.05;letter-spacing:-.045em}
+.mo1 .eb{display:block;font:400 18px/1.4 Manrope;letter-spacing:0;color:var(--soft);margin-bottom:12px;opacity:1}
+main [class^=mo] .lead{margin-top:18px;font-size:clamp(18px,1.35vw,23px);line-height:1.45;max-width:23em}
+/* 1. міст стає на опори */
+.mo1{background:#000}.mo1 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:34%;z-index:2}.mo1 .btn{margin-top:24px;white-space:nowrap}
+.moS{--up:0;position:absolute;right:calc(var(--pad)*.55);width:min(54vw,calc(var(--fh)*1.28));aspect-ratio:1500/1109;top:calc(var(--fh)*(.31 - .21*var(--up)))}
+.moS img{position:absolute;inset:0;width:100%;height:100%;will-change:transform,opacity}.moS .z{opacity:0}.moS .m{filter:drop-shadow(0 22px 14px rgba(0,0,0,.6))}
+.mo1::after{content:"";position:absolute;right:0;bottom:0;width:62%;height:26%;background:linear-gradient(transparent,#000 92%);pointer-events:none}
+/* 2. опори й проміжок */
+.mo2{background:linear-gradient(#43444a,#2a2b30);--soft:#c9c9cf}.moB{position:absolute;left:50%;top:4%;translate:-50% 0;height:52%;aspect-ratio:1800/612;max-width:92%}
+.moB img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.moB img:first-child{filter:drop-shadow(0 26px 24px rgba(0,0,0,.5))}.moB img+img{opacity:0}
+.moO{-webkit-mask-image:linear-gradient(90deg,#000 27%,transparent 28.6%,transparent 76.4%,#000 78%);mask-image:linear-gradient(90deg,#000 27%,transparent 28.6%,transparent 76.4%,#000 78%)}
+.moT{-webkit-mask-image:linear-gradient(90deg,transparent 27%,#000 28.6%,#000 76.4%,transparent 78%);mask-image:linear-gradient(90deg,transparent 27%,#000 28.6%,#000 76.4%,transparent 78%)}
+.moL{--k:0;position:absolute;left:0;right:0;top:calc(100% + 10px);display:grid;opacity:var(--k)}.lo{grid-template-columns:27.5% 22.5%;justify-content:space-between}.lt{left:29.5%;right:24%;grid-template-columns:repeat(3,1fr);gap:1.6%}
+.moL i{border-top:1.5px solid var(--o);font-style:normal;padding-top:8px;transform:scaleX(calc(.4 + .6*var(--k)))}.moL b{font:400 clamp(18px,1.5vw,24px)/1.2 Manrope}
+.mo2 .tx{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,4.6vh,60px)}main .mo2 .sl2>*{display:flex;justify-content:space-between;align-items:flex-end;align-self:end;gap:40px}.mo2 .lead{width:min(31vw,480px);color:var(--ink)}
+/* 3. без моста і з мостом */
+.mo3{background:linear-gradient(120deg,#f3f4f6,#d3d6db);--soft:#4a4b52}.mo3 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:29%}
+.moP{position:absolute;right:var(--pad);top:50%;translate:0 -50%;width:min(61%,calc(var(--fh)*1.8));display:grid;grid-template-columns:1fr 1fr;gap:2.4vw}.moP figure{margin:0}.moP img{width:100%;height:auto;filter:drop-shadow(0 22px 20px rgba(20,24,32,.3))}.moP figcaption{margin-top:18px;padding-left:4%;font-size:20px;color:var(--ink)}
+/* 4. жувальна поверхня */
+.mo4{background:#000}.mo4 .ph{position:absolute;right:0;top:0;bottom:0;width:60%;overflow:hidden;background:#000;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}.mo4 .ph img{transform-origin:6% 58%;object-position:30% 50%;will-change:transform}
+.mo4 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:35%}.mo4 h2{font-size:clamp(32px,min(3.3vw,7.4vh),64px)}
+/* точки з підписами */
+.moP4{position:absolute;inset:0;z-index:2;pointer-events:none}.moP4 i{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--o);box-shadow:0 0 0 5px rgba(255,255,255,.85);font-style:normal}
+.moP4 i::before{content:"";position:absolute;right:19px;top:6px;height:1.5px;width:calc(var(--l) - 12px);background:var(--o)}.moP4 b{position:absolute;right:calc(var(--l) + 16px);top:50%;translate:0 -50%;font:400 clamp(18px,1.3vw,22px)/1 Manrope;color:var(--ink);white-space:nowrap}.lg{display:none}
+/* телефон і вузькі високі вікна: номери на фото, підписи під текстом */
+.num .moP4 i{width:24px;height:24px;margin:-12px;box-shadow:none;display:grid;place-items:center}.num .moP4 i::before,.num .moP4 b{display:none}.num .moP4 i::after{content:attr(data-n);font:600 14px/1 Manrope;color:#000}.num .lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:16px}.num .lg b{color:var(--o);font-weight:600}
+/* 5. спереду */
+.mo5{background:#000}.mo5>img{position:absolute;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}.mo5 .tx{position:absolute;left:var(--pad);right:var(--pad);top:clamp(18px,4.4vh,52px);display:flex;justify-content:space-between;align-items:flex-start;gap:40px}.mo5 .lead{width:min(31vw,480px);color:var(--ink);margin-top:6px!important}
+/* 6. коротко про мости */
+.mo6{display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vh,60px) var(--pad)}.mo6 h2{font-size:clamp(36px,min(4.1vw,8.4vh),80px)}
+.mo6 dl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4.6vh,52px) clamp(32px,5vw,96px);margin-top:clamp(24px,6vh,64px)}.mo6 dl>div{border-top:1px solid var(--line);padding-top:clamp(12px,2.2vh,22px)}.mo6 dt{font-size:18px;color:var(--soft)}.mo6 dd{margin:6px 0 0;font:300 clamp(22px,min(1.95vw,4vh),36px)/1.28 Manrope;letter-spacing:-.02em}.mo6 .lk{font-weight:400}
+.n7.mo7{grid-template-rows:minmax(0,1fr)}.mo7>img{background:#000;object-position:50% 50%}
+@media(max-width:860px){
+main [class^=mo] .lead{margin-top:12px}
+.mo1 .tx,.mo2 .tx,.mo4 .tx{left:var(--pad);right:var(--pad);width:auto;top:auto;bottom:30px;translate:none}main .mo1 .sl2>*,main .mo4 .sl2>*{align-self:start}.mo1 h1,.mo1 h2,.mo2 h2,.mo3 h2,.mo5 h2{font-size:clamp(34px,9.6vw,54px)}.mo4 h2{font-size:clamp(30px,8.2vw,48px)}.mo1 .btn{margin-top:16px}
+.moS img:not(.m){-webkit-mask-image:linear-gradient(#000 74%,transparent 98%);mask-image:linear-gradient(#000 74%,transparent 98%);}.moS{width:100%;right:0;top:calc(var(--fh)*(.17 - .09*var(--up)))}.mo1::after{width:100%;height:58%;background:linear-gradient(transparent,#000 34%)}
+.moB{width:94%;max-width:none;height:auto;top:20%}main .mo2 .sl2>*{display:block;align-self:start}.mo2 .lead,.mo5 .lead{width:auto}.moL b{font-size:16px}
+.mo3{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:20px var(--pad)}.mo3 .tx,.moP{position:static;translate:none;width:auto}.moP{gap:14px}.moP figcaption{font-size:18px;margin-top:10px}
+.mo4 .ph{left:0;width:auto;bottom:auto;height:60%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.mo5 .tx{display:block;top:auto;bottom:30px}.mo5>img{top:-3%;bottom:auto;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent);height:auto;width:150vw;max-width:none;right:50%;translate:50% 0}
+.mo6{height:auto!important;min-height:var(--fh);overflow:visible}.mo6 dl{grid-template-columns:1fr;gap:18px;margin-top:22px}.mo6 dd{font-size:21px}
+.mo7>img{object-position:50% 30%}.mo7~.last .tt{font-size:13px}}
+@media(max-width:860px) and (max-height:740px){.moS{width:76%;right:12%}}
+@media(min-width:861px) and (max-width:1360px){.mo4 h2{font-size:2.7vw}}

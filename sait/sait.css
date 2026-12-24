@@ -4,6 +4,7 @@
 .top{view-transition-name:shapka}
 .top nav a{white-space:nowrap}.top nav a[aria-current]::after{transform:scaleX(1)}
 @media(min-width:1081px) and (max-width:1300px){.top .logo{flex:none}.top nav{gap:clamp(10px,1vw,16px);font-size:clamp(14px,1.2vw,15px)}}
+@media(min-width:1081px) and (max-width:1190px){.top{gap:18px}.top nav{gap:8px;font-size:13.6px}.top .logo img{height:36px}}
 .desc .txt{display:inline-block}
 .desc p{visibility:hidden;pointer-events:none}.desc p.on{visibility:visible;pointer-events:auto}
 .dr{overflow:clip}

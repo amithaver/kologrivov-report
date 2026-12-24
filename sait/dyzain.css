@@ -1,0 +1,37 @@
+/* Сторінка «Цифровий дизайн усмішки» (dyzain.html). Доповнює base, poslugy_d, viniry, total, na_impl */
+.ds1,.ds2{position:sticky;top:var(--top);height:var(--fh);overflow:hidden}
+.ds1 h1,main [class^=ds] h2{font-size:clamp(36px,min(4.1vw,9vh),80px);line-height:1.05;letter-spacing:-.045em}
+.ds1 .eb{display:block;font:400 18px/1.4 Manrope;letter-spacing:0;color:var(--soft);margin-bottom:12px;opacity:1}
+main [class^=ds] .lead{margin-top:18px;font-size:clamp(18px,1.35vw,23px);line-height:1.45;max-width:23em;text-wrap:balance}
+/* 1. контур заповнюється керамікою */
+.ds1{background:#000}.ds1{--o1:1}.ds1 .ph{--c:50.92%;position:absolute;right:0;top:0;width:min(92%,calc(var(--fh)*2.18));aspect-ratio:2400/1000;translate:0 -4.6%}
+.ds1 .ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 92%,transparent)}
+.cv{position:absolute;inset:0;background:#000;-webkit-clip-path:inset(0 calc(100% - var(--c)) 0 0);clip-path:inset(0 calc(100% - var(--c)) 0 0)}.cv svg{width:100%;height:100%;fill:none;stroke:#f4f3f1;stroke-width:4}
+.ln1{position:absolute;left:var(--c);top:0;height:96%;width:2px;margin-left:-1px;background:var(--o);opacity:var(--o1)}
+.ds1 .tx{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(20px,3.6vh,54px)}main .ds1 .sl2>*{display:flex;justify-content:space-between;align-items:flex-end;align-self:end;gap:40px}.ds1 .rr{width:min(23.5vw,480px)}.ds1 .btn{margin-top:22px;white-space:nowrap}.ds1 .lead{margin-top:0!important;color:var(--ink)}
+.pr{font-size:16px;line-height:1.4;color:var(--soft)}.ds1 .pr{position:absolute;left:var(--pad);top:clamp(16px,4vh,40px);opacity:var(--o1)}.ds2 .pr{margin-top:clamp(18px,4vh,40px)}
+/* 2. креслення й ті самі зуби */
+.ds2{background:linear-gradient(120deg,#eceef1,#b9bdc5);--soft:#45464d}.ds2 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:31%}
+.kr{--w:0;position:absolute;right:var(--pad);top:50%;translate:0 -50%;height:94%;aspect-ratio:1856/1450}.kr svg{position:absolute;inset:0;width:100%;height:100%}.kr .k path{fill:rgba(255,255,255,.28);stroke:#1b1c20;stroke-width:5}.kr line{stroke:#1b1c20;stroke-opacity:.28;stroke-width:2.5}.kr line.c{stroke:var(--o);stroke-opacity:1;stroke-width:4}
+.kr>img{position:absolute;left:0;bottom:2%;width:100%;height:auto;filter:drop-shadow(0 18px 16px rgba(20,24,32,.35))}
+.kr .w{opacity:var(--w)}.kr .w path{stroke:var(--o);stroke-width:9;fill:none}.kr text{font:400 100px Manrope;letter-spacing:-.03em;text-anchor:middle;fill:#1b1c20}
+.lgd{list-style:none;padding:0;margin-top:clamp(16px,3.4vh,34px)}.lgd li{border-top:1px solid var(--line);padding:clamp(8px,1.5vh,14px) 0;font-size:clamp(18px,1.35vw,23px)}.lgd b{display:inline-block;width:1.8em;font-weight:500}
+/* 3. модель у руці */
+.ds3{background:#2a2930}.ds3>img{position:absolute;left:0;top:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,#000 84%,transparent);mask-image:linear-gradient(90deg,#000 84%,transparent)}.ds3 .tx{position:absolute;right:var(--pad);top:50%;translate:0 -50%;width:31%}
+/* 4. поруч із сусідніми */
+.ds4{background:#000}.ds4 .ph{position:absolute;right:0;top:0;height:100%;width:64%;-webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.5) 14%,#000 34%);mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.5) 14%,#000 34%)}.ds4 .ph img{object-position:50% 30%;-webkit-mask-image:linear-gradient(#000 74%,transparent 98%);mask-image:linear-gradient(#000 74%,transparent 98%)}.ds4 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:32%}main .ds4 h2{font-size:clamp(34px,min(3.4vw,8vh),66px)}
+/* 5. коли потрібен */
+.ds5{display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,4.4vh,56px) var(--pad)}.dzk{margin-top:clamp(18px,4.4vh,52px)}
+.dzk>div{display:grid;grid-template-columns:1fr minmax(220px,24%) 1fr;gap:clamp(24px,4.6vw,90px);align-items:center;border-top:1px solid var(--line);padding:clamp(12px,2.3vh,26px) 0}.dzk h3{font-size:clamp(24px,min(2.1vw,4.4vh),40px);line-height:1.2;letter-spacing:-.02em}.dzk svg{width:100%;height:clamp(76px,14.5vh,150px);fill:none;stroke:var(--ink);stroke-width:9}.dzk svg .hi{fill:#fff;stroke:var(--o);stroke-width:12}.dzk p{font-size:clamp(18px,1.35vw,23px);line-height:1.45}.dzk .lk{font-weight:500}
+/* 6. запитання */
+.n7.ds6{grid-template-rows:minmax(0,1fr)}.ds6>img{background:#000;object-position:50% 50%}
+@media(max-width:860px){
+main [class^=ds] .lead{margin-top:12px}.ds1 h1,main [class^=ds] h2{font-size:clamp(33px,9.4vw,54px)}
+.ds1 .tx,.ds2 .tx,.ds3 .tx,.ds4 .tx{left:var(--pad);right:var(--pad);width:auto;top:auto;bottom:28px;translate:none}main .ds1 .sl2>*{display:block;align-self:start}main .ds2 .sl2>*{align-self:start}.ds1 .rr{width:auto}.ds1 .lead{margin-top:12px!important}.ds1 .btn{margin-top:16px}
+.ds1 .ph{width:114%;right:auto;left:-7.5%;translate:none;top:15%}.ds1 .ph>img{-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.kr{height:auto;width:calc(100% - 2*var(--pad));top:8%;translate:none}.lgd{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px}.lgd li{border:0;padding:0;font-size:17px}.lgd b{width:auto;margin-right:4px}
+.ds1 .pr{top:calc(15% + 47.5vw + 8px)}.ds2 .pr{margin-top:12px}.ds3>img{width:140%;height:auto;left:-18%;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.ds4 .ph{width:100%;height:46%;top:7%;-webkit-mask-image:none;mask-image:none}
+.ds5{height:auto!important;min-height:var(--fh);overflow:visible}.dzk>div{grid-template-columns:1fr 38%;gap:6px 18px;padding:16px 0}.dzk p{grid-column:1/3}.dzk svg{height:72px}
+.ds4 .ph img{-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 74%,transparent 98%);mask-image:linear-gradient(transparent,#000 22%,#000 74%,transparent 98%)}.ds6>img{object-position:50% 40%}}
+@media(max-width:860px) and (max-height:740px){.kr{width:78%;right:11%;top:2%}.ds1 .ph{top:3%}.ds1 .pr{top:calc(3% + 47.5vw + 2px)}}

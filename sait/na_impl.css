@@ -1,0 +1,31 @@
+/* Сторінка «На імплантатах» (na_implantatah.html). Доповнює base, poslugy_d, viniry, total */
+.h3{height:calc(var(--fh)*3)}
+.n2,.n4,.n5{position:sticky;top:var(--top);height:var(--fh);overflow:hidden}
+main .sl2>*{align-self:center}
+.n1 h1{font-size:clamp(38px,min(4.1vw,9vh),80px);line-height:1.05;letter-spacing:-.045em}.n1 .eb{display:block;font:400 18px/1.4 Manrope;letter-spacing:0;color:var(--soft);margin-bottom:12px;text-transform:none}.n1 .lead{margin-top:18px;max-width:23em}.n1 .btn{margin-top:24px;white-space:nowrap}
+/* 1. диск */
+.n1{background:linear-gradient(120deg,#f3f4f6,#d3d6db);--soft:#4a4b52}.n1 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:46%}.n1>img{position:absolute;right:8%;top:5%;height:90%;width:auto;filter:drop-shadow(-14px 26px 26px rgba(20,24,32,.32))}
+/* 2. робота підіймається, під нею шість опор */
+.n2{background:#050507}.n2 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:34%;z-index:2}.n2 h2{font-size:clamp(36px,min(4.1vw,9vh),80px)}
+.lay{position:absolute;right:calc(var(--pad)*.6);top:50%;translate:0 -50%;width:min(57vw,calc(var(--fh)*1.42));aspect-ratio:950/630}.lay img{position:absolute;inset:0;width:100%;height:100%;will-change:transform,opacity}
+/* 3. три роботи, від меншої до більшої */
+.n3{background:#000;display:flex;flex-direction:column;padding:clamp(22px,5.4vh,60px) var(--pad) clamp(20px,4.6vh,52px)}
+.g3{flex:1;min-height:0;display:grid;grid-template-columns:19fr 34fr 40fr;gap:clamp(22px,2.6vw,52px);margin-top:clamp(10px,2vh,24px)}.g3 figure{margin:0;display:flex;flex-direction:column;min-height:0}.g3 img{flex:1;min-height:0;width:100%;height:0;object-fit:contain;object-position:50% 100%;}.g3 figure+figure img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}.nw{white-space:nowrap}
+.g3 figcaption{border-top:1px solid var(--line);padding-top:clamp(12px,2.2vh,22px);min-height:clamp(128px,20vh,170px)}.lk{color:var(--ink);border-bottom:1.5px solid var(--o);padding-bottom:2px;white-space:nowrap}
+/* 4. колір */
+.n4,.n7{display:grid}.n4{grid-template-columns:55% 1fr;--soft:#4a4b52}.n4 .ph,.n5 .ph{position:relative;overflow:hidden;background:#0a0a0c}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.n4 .ph img+img{opacity:0}.n4 .tx{align-self:center;padding:0 var(--pad) 0 clamp(28px,4vw,72px)}
+/* 5. піч */
+.n5{background:#070709}.n5 .ph{position:absolute;right:0;top:0;bottom:0;width:max(46%,calc(var(--fh)*.94));background:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%);mask-image:linear-gradient(90deg,transparent,#000 16%)}.n5 .ph img+img{opacity:0}.n5 .ph img{object-position:50% 100%}.n5 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:38%}.n5 h2,.n6 h2{font-size:clamp(36px,min(4.1vw,9vh),80px)}
+/* 6. у руці */
+.n6{background:#050507}.n6 .p{position:absolute;left:0;top:50%;translate:0 -50%;height:min(100%,46vw);aspect-ratio:1080/920}.n6 .p img{width:100%;height:100%;object-fit:cover}.n6 .p::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 78%,#050507 99.5%),linear-gradient(0deg,#050507,transparent 12%,transparent 90%,#050507)}.n6 .tx{position:absolute;left:58%;right:var(--pad);top:50%;translate:0 -50%}
+/* 7. запитання */
+.n7{grid-template-columns:1fr 38%}.n7>img{width:100%;height:100%;object-fit:cover;object-position:0 50%}.n7 .tx{align-self:center;padding:24px clamp(28px,4vw,72px) 24px var(--pad)}.q4{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3.4vh,36px) clamp(24px,3vw,56px);margin-top:clamp(18px,4vh,44px)}
+.n7 .qa h3{font-size:clamp(21px,min(1.55vw,3.3vh),30px)}
+@media(max-width:860px){
+.n1{height:var(--fh)!important;min-height:0}.n1 .tx{width:auto;right:var(--pad);top:auto;bottom:26px;translate:none}.n1 h1{font-size:clamp(34px,9.6vw,54px)}.n1 .lead{margin-top:12px}.n1 .btn{margin-top:16px}.n1>img{height:min(44%,96vw);top:3%;right:50%;translate:50% 0}
+.n2 .tx,.n5 .tx,.n6 .tx{left:var(--pad);right:var(--pad);width:auto;top:auto;bottom:34px;translate:none}main .sl2>*{align-self:start}.lay{width:94%;right:3%;top:33%}.n2 h2,.n5 h2,.n6 h2{font-size:clamp(34px,10vw,54px)}
+.n3{padding:28px var(--pad) 26px}.g3{display:flex;flex-direction:column;gap:22px}.g3 img{flex:none;height:auto}.g3 figure:first-child img{height:52vw}.g3 figcaption{min-height:0}
+.n4{display:flex;flex-direction:column}.n4 .ph{flex:none;height:58%}.n4 .tx{align-self:auto;padding:26px var(--pad)}
+.n5 .ph{left:0;width:auto;bottom:auto;height:64%;-webkit-mask-image:linear-gradient(#000 84%,transparent);mask-image:linear-gradient(#000 84%,transparent)}
+.n6{height:var(--fh)!important;min-height:0}.n6 .p{width:100%;height:auto;top:5%;translate:none}
+.n7{display:flex;flex-direction:column}.n7>img{order:-1;flex:none;height:48vw}.q4{grid-template-columns:1fr}}

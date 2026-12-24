@@ -1,0 +1,41 @@
+/* Сторінка «Тотальні реабілітації» (total.html). Доповнює base.css, poslugy_d.css, viniry.css */
+.sl2{display:grid}.sl2>*{grid-area:1/1;opacity:0;translate:0 14px;visibility:hidden;transition:opacity .3s,translate .6s var(--e),visibility 0s .3s}.sl2>.on{opacity:1;translate:0 0;visibility:visible;transition:opacity .5s .15s,translate .7s var(--e) .15s,visibility 0s}
+.lead{text-wrap:pretty;font-size:clamp(18px,1.35vw,23px);line-height:1.45}main h2{font-size:clamp(32px,min(3.5vw,7.4vh),64px);line-height:1.08;letter-spacing:-.04em}main h2+.lead{margin-top:16px}
+main img{height:auto}
+
+/* 1 */
+.t1{background:#050506}.t1>img{position:absolute;left:50%;top:3.5%;translate:-50% 0;width:auto;height:58%;max-width:94%;object-fit:contain}
+.b1{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,4.6vh,60px);display:flex;justify-content:space-between;align-items:flex-end;gap:40px}.t1 h1{font-size:clamp(38px,min(4.5vw,9.4vh),84px);line-height:1.05;letter-spacing:-.045em}.r1{width:min(31vw,480px)}.r1 .btn{margin-top:22px;white-space:nowrap}
+
+/* 2 і 4: фото, рядок або точка наближає місце */
+.t2,.t4{display:grid;grid-template-columns:62% 1fr}.t4{grid-template-columns:1fr 63%;background:#070709}
+.zp{position:relative;overflow:hidden;background:#000}.zi{position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,calc(var(--fh)*1.5));aspect-ratio:3/2;transform-origin:0 0}.zi img{width:100%;height:100%}.zi .sp{scale:calc(1/var(--z,1))}
+.t2 .tx,.t4 .tx{padding:clamp(24px,7vh,72px) var(--pad) clamp(16px,4.6vh,52px) clamp(24px,3.4vw,60px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}.t4 .tx{padding-left:var(--pad);padding-right:clamp(24px,3vw,52px)}
+.t2 .op,.t4 .op{margin:0}.t2 .op button,.t4 .op button{padding-top:clamp(9px,1.7vh,18px);padding-bottom:clamp(9px,1.7vh,18px)}.t2 .op .big,.t4 .op .big{font-size:clamp(23px,min(2vw,4.1vh),36px)}.t2 .sub,.t4 .sub{margin-top:2px}.t2 .op button{display:flex;align-items:baseline;gap:20px}.t2 .big{min-width:2.5em;font-variant-numeric:tabular-nums}
+
+/* 3. щелепи розходяться */
+.t3,.t6{position:sticky;top:var(--top);height:var(--fh);overflow:hidden;--p:0}.t3{background:linear-gradient(#43444a,#2a2b30);--soft:#cfcfd4}
+.t3 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:32%}.t3 .sl2>*{align-self:center}.t3 ul{list-style:none;padding:0;margin-top:clamp(14px,3vh,30px)}.t3 li{border-top:1px solid var(--line);padding:clamp(10px,2vh,20px) 0}.t3 li.big,.t3 li .big{font-size:clamp(25px,min(2.3vw,4.8vh),40px)}
+.jj{position:absolute;right:3.5%;top:50%;width:min(56%,calc(var(--fh)*1.32));height:0}.jj img{position:absolute;left:0;width:100%;will-change:transform;filter:drop-shadow(0 18px 16px rgba(0,0,0,.4))}
+.jj img:first-child{bottom:0;left:2.4%;width:95.2%;z-index:1;transform:translateY(calc(15% - var(--p)*25%))}.jj img:last-child{top:0;transform:translateY(calc(-9% + var(--p)*17%))}
+
+/* 5 */
+.t5{display:grid;grid-template-columns:62% 1fr;--soft:#4a4b52}.t5 .p{position:relative;overflow:hidden;background:#1a1b1f}.t5 .p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;scale:1.17;transform-origin:51% 28%}.t5 .tx{align-self:center;padding:0 var(--pad) 0 clamp(28px,3vw,56px)}.t5 h2{font-size:clamp(32px,min(2.9vw,8vh),58px)}
+
+/* 6. одна робота до випікання і після */
+.t6{background:#050507}.ab{position:absolute;left:0;top:25%;width:100%;aspect-ratio:2000/907;-webkit-mask-image:linear-gradient(transparent,#000 9%);mask-image:linear-gradient(transparent,#000 9%)}.ab img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.cl{position:absolute;inset:0;clip-path:inset(0 0 0 calc(var(--p)*100%))}.ln6{position:absolute;top:0;bottom:0;left:0;width:100%;transform:translateX(calc(var(--p)*100%));border-left:1.5px solid var(--o);opacity:var(--l,0)}
+.t6 .tx{position:absolute;left:var(--pad);right:var(--pad);top:clamp(18px,5vh,56px)}.t6 .tx>div{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}.t6 .lead{width:min(31vw,440px);color:var(--ink)}
+
+/* 7. відповіді під макро */
+.t7{display:flex;flex-direction:column}.t7>img{flex:1;min-height:0;width:100%;height:0;object-fit:cover;object-position:50% 42%}.fq7{padding:clamp(20px,4.6vh,52px) var(--pad) clamp(22px,5vh,56px)}
+.c3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3.4vw,64px);margin-top:clamp(16px,3.4vh,36px)}.qa{border-top:1px solid var(--line);padding-top:clamp(12px,2.2vh,22px)}.qa h3{font-size:clamp(22px,min(1.7vw,3.6vh),32px);line-height:1.2;letter-spacing:-.03em}.qa p{font-size:18px;line-height:1.5;color:var(--soft);margin-top:8px}
+
+@media(max-width:860px){
+main h2{font-size:clamp(31px,8.8vw,52px)}.lead{font-size:18px}
+.t1{height:var(--fh)!important;min-height:0}.t1>img{height:auto;width:96%;max-width:none;top:15%}.b1{display:block}.t1 h1{font-size:clamp(40px,11.5vw,64px)}.r1{width:auto;margin-top:12px}.r1 .btn{margin-top:16px}
+.t2,.t4{display:flex;flex-direction:column}.t4{flex-direction:column-reverse}.zp{flex:none;aspect-ratio:3/2}.zi{width:100%}.t2 .tx,.t4 .tx{flex:1;padding:22px var(--pad) 14px}
+.t3 .tx{left:var(--pad);right:var(--pad);width:auto;top:auto;bottom:24px;translate:none}.t3 .sl2>*{align-self:start}.jj{right:4%;width:92%;top:31%}.t3 li{padding:8px 0}
+.t5{display:flex;flex-direction:column}.t5 .p{flex:none;aspect-ratio:4/3}.t5 .p img{scale:1.04}.t5 .tx{align-self:auto;flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px var(--pad) 28px}
+.ab{width:108%;left:-4%;top:17%;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 70%,transparent)}.t6 .tx{top:auto;bottom:36px}.t6 .tx>div{align-self:start}.t6 .tx>div{display:block}.t6 .lead{width:auto}
+.t7>img{flex:none;height:46vw}.c3{grid-template-columns:1fr;gap:16px}}

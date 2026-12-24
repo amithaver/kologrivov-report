@@ -1,0 +1,7 @@
+/* спільне для зібраного сайту */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+.top{view-transition-name:shapka}
+.top nav a{white-space:nowrap}.top nav a[aria-current]::after{transform:scaleX(1)}
+@media(min-width:1081px) and (max-width:1300px){.top nav{gap:16px;font-size:15px}}
+.desc .txt{display:inline-block}

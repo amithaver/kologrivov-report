@@ -3,8 +3,11 @@
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
 .top{view-transition-name:shapka}
 .top nav a{white-space:nowrap}.top nav a[aria-current]::after{transform:scaleX(1)}
-@media(min-width:1081px) and (max-width:1300px){.top .logo{flex:none}.top nav{gap:clamp(10px,1vw,16px);font-size:clamp(14px,1.2vw,15px)}}
-@media(min-width:1081px) and (max-width:1190px){.top{gap:18px}.top nav{gap:8px;font-size:13.6px}.top .logo img{height:36px}}
+/* 12 пунктів: до 1240 меню за кнопкою, далі в один рядок */
+@media(min-width:1241px){.top .logo{flex:none}.top nav{gap:clamp(11px,calc((100vw - 1290px)/11),34px)}}
+@media(min-width:1241px) and (max-width:1420px){.top{gap:20px}.top nav{gap:9px;font-size:14.4px}}
+@media(min-width:1241px) and (max-width:1300px){.top nav{gap:8px;font-size:13.6px}.top .logo img{height:36px}}
+@media(min-width:1081px) and (max-width:1240px){.top .burger{display:block}.top nav{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px var(--pad) 20px;font-size:20px;display:none;border-bottom:1px solid var(--line)}.top nav.open{display:flex}.top nav a{padding:8px 0}}
 .desc .txt{display:inline-block}
 .desc p{visibility:hidden;pointer-events:none}.desc p.on{visibility:visible;pointer-events:auto}
 .dr{overflow:clip}

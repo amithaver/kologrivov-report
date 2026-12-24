@@ -1,0 +1,43 @@
+/* Сторінка «Як почати» (start.html). Доповнює base, poslugy_d, viniry, total, na_impl */
+.st1 h1,main [class^=st] h2,main .st2 h3{font-size:clamp(36px,min(4.1vw,9vh),80px);line-height:1.04;letter-spacing:-.045em;font-weight:400}.st1 h1{font-size:clamp(38px,min(4.6vw,10vh),88px)}
+.st1 .eb,main .st2 h2.eb{display:block;font:400 18px/1.4 Manrope;letter-spacing:0;color:var(--soft);margin-bottom:14px;opacity:1}
+main [class^=st] .lead{margin-top:18px;font-size:clamp(18px,1.35vw,23px);line-height:1.45;max-width:20em;text-wrap:balance}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hw.h3>i:nth-of-type(3){top:calc(var(--fh)*2)}
+/* 1. один зуб */
+.st1{background:#17141a}.zb{position:absolute;right:0;top:0;width:72%;height:100%;-webkit-mask:linear-gradient(90deg,#0000,#000 34%);mask:linear-gradient(90deg,#0000,#000 34%)}.zb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}.zb img+img{opacity:0;transition:opacity 1.3s var(--e)}.lit .zb img+img{opacity:1}
+.st1 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:33%}.st1 .btn{margin-top:24px}
+/* 2. три кроки: наряд, потім готова робота */
+.st2{--b:0;--g:0;position:sticky;top:var(--top);height:var(--fh);overflow:hidden;background:#fff;--soft:#4a4b52}
+.st2 .tx{position:absolute;left:59%;right:var(--pad);top:50%;translate:0 -50%}main .st2 h3{font-size:clamp(34px,min(3.3vw,7.6vh),66px)}.nm{display:block;font-weight:300;font-size:clamp(60px,min(7vw,15vh),130px);line-height:1;letter-spacing:-.05em;color:var(--o);margin-bottom:clamp(8px,1.8vh,20px)}
+.nr{position:absolute;left:var(--pad);top:50%;width:min(47%,760px);transform:translateY(calc(-50% - var(--g)*60px));opacity:calc(1 - var(--g)*1.4);background:#f3f3f5;border-radius:14px;padding:clamp(20px,4vh,44px) clamp(22px,2.6vw,48px)}
+.nt{display:flex;justify-content:space-between;align-items:baseline}.nt b{font-weight:400;font-size:clamp(28px,min(2.4vw,5vh),44px);letter-spacing:-.03em}.nt span{font-size:18px;color:var(--soft)}
+.zr{display:grid;grid-template-columns:repeat(16,1fr);margin:clamp(14px,3vh,32px) 0 clamp(8px,1.6vh,18px);border-bottom:1px solid #c9c9cf;padding-bottom:clamp(12px,2.4vh,24px)}.zr i{font-style:normal;font-size:clamp(14px,1.15vw,18px);text-align:center;aspect-ratio:1;display:grid;place-items:center;color:#6a6b73}.zr .z{color:#141417;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--o);border-radius:50%}
+.nr dl div{display:grid;grid-template-columns:9em 1fr;align-items:baseline;border-bottom:1px solid #dcdce1;padding:clamp(7px,1.5vh,15px) 0}.nr dl div:last-child{border:0}.nr dt{font-size:18px;color:var(--soft)}.nr dd{font-size:clamp(20px,min(1.6vw,3.4vh),28px);color:#141417}.nr .b dd{clip-path:inset(0 calc(100% - var(--b)*100%) 0 0)}
+.dl{position:absolute;left:0;top:0;width:58%;height:100%;opacity:var(--g)}.dl img{width:100%;height:100%;object-fit:contain;object-position:0 100%;transform:translateY(calc((1 - var(--g))*40px))}
+/* 3. скан або відбиток */
+.st3{display:grid;grid-template-columns:1fr 1fr;background:#000}.hf{position:relative;overflow:hidden;display:flex;flex-direction:column}.hf.a{background:#000;color:#f4f3f1;--soft:#c9c9ce}.hf.b{background:#000;color:#f4f3f1;--soft:#c9c9ce;border-left:1px solid #ffffff2e}.hf .tx{padding:clamp(24px,5.6vh,64px) var(--pad) clamp(14px,2.6vh,30px)}.hf.b .tx{padding-left:clamp(28px,4vw,72px)}.hf img{order:2;flex:1;min-height:0;width:100%;object-fit:contain;object-position:50% 100%}.hf.a img{position:absolute;right:6%;bottom:0;width:auto;height:88%;flex:none}.hf.a .lead{max-width:10em}.hf.b .lead{max-width:none}
+.hh{font-size:clamp(36px,min(4.1vw,9vh),80px);line-height:1.04;letter-spacing:-.045em}main .st3 .lead{margin-top:12px}
+/* 4. обсяг */
+.st4{position:sticky;top:var(--top);height:var(--fh);overflow:hidden;background:#0b0c0f}.dg{position:absolute;left:3%;top:50%;translate:0 -50%;height:96%;aspect-ratio:1300/1089}.dg img{position:absolute;inset:0;width:100%;height:100%}.dg img:nth-child(n+3){opacity:0}
+.st4 .tx{position:absolute;left:61%;right:var(--pad);top:50%;translate:0 -50%}main .st4 h2{font-size:clamp(34px,min(3.5vw,8vh),70px)}.ob{margin-top:clamp(22px,5vh,52px);border-left:1.5px solid var(--o);padding-left:20px}.ob p{font-size:clamp(25px,min(2.2vw,4.6vh),40px);letter-spacing:-.02em}
+/* 5. форма */
+.st5{--f:0;position:sticky;top:var(--top);height:var(--fh);overflow:hidden;background:#040404}.fo{position:absolute;left:50%;top:0;translate:-50% 0;width:min(100%,calc(var(--fh)*1.62));aspect-ratio:1600/737}.fo img{position:absolute;inset:0;width:100%;height:100%}.fo img+img{opacity:var(--f)}.pb{position:absolute;top:72%;padding:clamp(34px,6.5vh,64px) 12px 0 0;translate:-100% 0;border-right:1.5px solid var(--o);font-size:clamp(18px,1.4vw,24px);line-height:1.1;white-space:nowrap;opacity:calc(1 - var(--f)*1.6)}
+.st5 .tx{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,5vh,60px);display:flex;justify-content:space-between;align-items:flex-end;gap:40px}main .st5 h2{font-size:clamp(34px,min(3.5vw,8vh),70px)}main .st5 .lead{margin:0;max-width:none}.st5 .sl2{width:min(36vw,600px)}main .st5 .sl2>*{align-self:end}
+/* 6. наряд і термін */
+.st6{background:#bbbab5;--soft:#33343a}.st6>img{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:60% 40%;-webkit-mask:linear-gradient(90deg,#0000,#000 14%);mask:linear-gradient(90deg,#0000,#000 14%)}.st6 .tx{position:absolute;left:var(--pad);top:50%;translate:0 -50%;width:36%}main .st6 h2{font-size:clamp(38px,min(4.4vw,9.6vh),84px)}main .st6 .lead{font-size:clamp(20px,1.7vw,30px);color:#141417}
+/* 7. запитання */
+.n7.st7{background:#000;grid-template-columns:1fr 34%;grid-template-rows:minmax(0,1fr)}.n7.st7>img{object-position:50% 60%;-webkit-mask:linear-gradient(90deg,#0000,#000 22%);mask:linear-gradient(90deg,#0000,#000 22%)}.st7 .qa:last-child{grid-column:1/-1}main .st7 h2{font-size:clamp(32px,min(3.3vw,7.4vh),66px)}.st7 .q4{gap:clamp(12px,2.6vh,30px) clamp(24px,3vw,56px)}
+@media(max-width:860px){
+main [class^=st] .lead{margin-top:12px}.st1 h1,main [class^=st] h2,.hh{font-size:clamp(33px,9.4vw,54px)!important}main .st2 h2.eb{font-size:18px!important}main .st2 h3{font-size:clamp(29px,8vw,46px)}
+main>.st1,main>.st3,main>.st6{height:var(--fh)!important}
+.st1 .tx,.st6 .tx{left:var(--pad);right:var(--pad);width:auto;top:28px;translate:none}.st1 .btn{margin-top:18px}.zb{width:100%;height:43%;top:auto;bottom:0;-webkit-mask:linear-gradient(#0000,#000 18%);mask:linear-gradient(#0000,#000 18%)}.zb img{object-position:46% 50%}
+.nr{left:16px;right:16px;width:auto;top:auto;bottom:calc(20px + var(--sp));transform:translateY(calc(var(--g)*-40px));padding:16px 18px}.zr{grid-template-columns:repeat(8,1fr);row-gap:2px;margin:10px 0 4px;padding-bottom:8px}.zr i{font-size:14px;aspect-ratio:auto;height:28px;width:28px;justify-self:center}.nr dl div{grid-template-columns:6em 1fr;padding:5px 0}.nr dt,.nr dd{font-size:18px}.nt span{font-size:16px}.nt b{font-size:26px}
+.st2 .tx{left:var(--pad);right:var(--pad);top:calc(20px + var(--sp)*.5);translate:none}.nm{font-size:44px;margin-bottom:4px}main .st2 h2.eb{margin-bottom:4px}main .sl2>*{align-self:start}.dl{width:100%;height:58%;top:auto;bottom:0}.dl img{object-fit:cover;object-position:50% 100%}
+.st3{grid-template-columns:none;grid-template-rows:1fr 1fr}.hf .tx,.hf.b .tx{padding:20px var(--pad) 8px}main .st3 .lead{margin-top:4px}.hf.a img{height:92%}.hf.b{border-left:0;border-top:1px solid #ffffff2e}.hf.a .lead{max-width:9em}
+.dg{left:50%;translate:-50% 0;top:calc(12px + var(--sp)*1.2);height:auto;width:min(100%,calc((var(--fh) - 300px)*1.19))}.st4 .tx{left:var(--pad);top:auto;bottom:calc(26px + var(--sp));translate:none}.ob{margin-top:18px;padding-left:16px}
+.fo{width:124%;top:15%}.st5 .tx{display:block;bottom:calc(26px + var(--sp))}.st5 .sl2{width:auto;margin-top:12px}main .st5 .sl2>*{align-self:start}
+.st6>img{width:100%;height:58%;top:auto;bottom:0;-webkit-mask:linear-gradient(#0000,#000 18%);mask:linear-gradient(#0000,#000 18%)}
+.n7.st7>img{height:78vw!important;-webkit-mask:none;mask:none}.st7~.last .tt{font-size:13px}main{--sp:clamp(0px,calc((var(--fh) - 640px)*.3),60px)}}
+@media(max-width:860px) and (max-height:740px){.nr dl .a:nth-child(2){display:none}.nm{display:none}.zr i{height:24px;width:24px}.nr{padding:12px 16px}}
+@media(max-width:860px){.st5 h2 br{display:none}}

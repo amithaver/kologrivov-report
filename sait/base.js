@@ -20,10 +20,16 @@ $$('[data-sw]').forEach(r=>{
 });
 
 // сцена: картинка безперервно наближається під час прокрутки, сусідні кадри перетікають один в одного
-const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,T=.3;
+const RM=false,T=.3;
+// плавний перехід рахуємо самі: системний вимикається разом з анімацією Windows
+let ruhId=0;const ruhStop=()=>{if(ruhId){cancelAnimationFrame(ruhId);ruhId=0;document.documentElement.style.scrollSnapType=''}};
+function ruh(top,ms=700){ruhStop();const a=scrollY,z=Math.max(0,Math.min(top,document.documentElement.scrollHeight-innerHeight)),t0=performance.now();document.documentElement.style.scrollSnapType='none';
+  const f=t=>{const x=Math.max(0,Math.min(1,(t-t0)/ms)),e=x<.5?4*x*x*x:1-(2-2*x)**3/2;scrollTo({top:a+(z-a)*e,behavior:'instant'});if(x<1)ruhId=requestAnimationFrame(f);else ruhStop()};ruhId=requestAnimationFrame(f)}
+addEventListener('touchstart',ruhStop,{passive:true});
+document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]'),t=l&&l.hash.length>1&&document.getElementById(l.hash.slice(1));if(t){e.preventDefault();ruh(scrollY+t.getBoundingClientRect().top-bar.offsetHeight,900);history.replaceState(null,'',l.hash)}});
 const tracks=$$('.track').map(tr=>{const st=tr.querySelector('.stage'),th=st.dataset.themes.split(','),N=th.length,
   md=$$('.media>[data-s]',st).sort((x,y)=>x.dataset.s-y.dataset.s);
-  $$('[data-go]',st).forEach(x=>x.onclick=()=>{const r=tr.getBoundingClientRect(),tot=r.height-innerHeight;scrollTo({top:scrollY+r.top+tot*(+x.dataset.go+.5)/N,behavior:'smooth'})});
+  $$('[data-go]',st).forEach(x=>x.onclick=()=>{const r=tr.getBoundingClientRect(),tot=r.height-innerHeight;ruh(scrollY+r.top+tot*(+x.dataset.go+.5)/N,900)});
   return{tr,st,th,N,md,i:-1,f:null}});
 function scene(t,f){
   t.md.forEach((m,k)=>{const l=f-k;let o=1;if(k>0)o=Math.min(o,(l+.2)/.2);if(k<t.N-1)o=Math.min(o,(.86-l)/.24);o=Math.max(0,Math.min(1,o));

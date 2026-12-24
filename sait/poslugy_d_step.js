@@ -13,7 +13,7 @@
   const step = d => {
     const k = at(), n = Math.max(0, Math.min(fr.length - 1, k + d));
     lock = performance.now() + (RM ? 200 : 750);
-    if (n !== k) scrollTo({ top: scrollY + fr[n].getBoundingClientRect().top - H(), behavior: RM ? 'instant' : 'smooth' });
+    if (n !== k) ruh(scrollY + fr[n].getBoundingClientRect().top - H());
   };
   addEventListener('wheel', e => {
     if (e.ctrlKey || free() || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;

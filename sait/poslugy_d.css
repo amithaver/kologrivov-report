@@ -132,4 +132,4 @@ html .top .logo .ld{opacity:1!important}html .top .logo .ll{opacity:0!important}
 .s7{--r:76px}.ln{inset:auto 0 0;width:100%;height:min(54svh,112vw);-webkit-mask-image:none;mask-image:none}.ln img{object-position:62% 100%}
 .s5{padding:60px var(--pad);align-content:center}.sh article>img{height:30vh}.sh dd{font-size:20px}
 }
-@media(prefers-reduced-motion:reduce){.it.go .real,.it.go .mesh,.it.go .scan{animation:none}.it .mesh{visibility:hidden}.auto .list li.on::after{animation:none}}
+

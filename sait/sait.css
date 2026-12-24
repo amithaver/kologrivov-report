@@ -5,3 +5,6 @@
 .top nav a{white-space:nowrap}.top nav a[aria-current]::after{transform:scaleX(1)}
 @media(min-width:1081px) and (max-width:1300px){.top nav{gap:16px;font-size:15px}}
 .desc .txt{display:inline-block}
+.desc p{visibility:hidden;pointer-events:none}.desc p.on{visibility:visible;pointer-events:auto}
+.dr{overflow:clip}
+@media(hover:hover){.desc .txt{display:none}.pick [data-h]{cursor:pointer}.pick [data-h]::after{content:"\2192";display:inline-block;margin-left:.4em;color:var(--o);opacity:0;transform:translateX(-.3em);transition:opacity .3s,transform .4s var(--e)}.pick [data-h][aria-pressed=true]::after{opacity:1;transform:none}}
